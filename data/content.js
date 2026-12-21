@@ -57,31 +57,60 @@ export const portfolioContent = {
       "Galería diseñada para respetar las proporciones originales de cada obra o fotografía, sin recortes forzados.",
     items: [
       {
-        id: "arte-01",
-        titulo: "[Espacio reservado] Obra o serie 01",
-        categoria: "Técnica / Disciplina",
-        anio: "Año",
-        descripcion: "Espacio reservado para descripción de la obra, dimensiones o contexto creativo.",
-        imagen: null,
-        imagenPlaceholder: "Obra 01 — Proporción original"
+        id: "arte-reinterpretacion",
+        titulo: "Reinterpretación de rostro",
+        categoria: "Acrílico sobre lienzo",
+        anio: "2019",
+        descripcion: "",
+        imagen: "assets/img/arte/reinterpretacion-imagen-de-la-web.jpg"
       },
       {
-        id: "arte-02",
-        titulo: "[Espacio reservado] Obra o serie 02",
-        categoria: "Técnica / Disciplina",
-        anio: "Año",
-        descripcion: "Espacio reservado para descripción de la obra, dimensiones o contexto creativo.",
-        imagen: null,
-        imagenPlaceholder: "Obra 02 — Proporción original"
+        id: "arte-galaxia",
+        titulo: "Galaxia",
+        categoria: "Acrílico sobre lienzo",
+        anio: "2019",
+        descripcion: "",
+        imagen: "assets/img/arte/galaxia.jpg"
       },
       {
-        id: "arte-03",
-        titulo: "[Espacio reservado] Obra o serie 03",
-        categoria: "Técnica / Disciplina",
-        anio: "Año",
-        descripcion: "Espacio reservado para descripción de la obra, dimensiones o contexto creativo.",
-        imagen: null,
-        imagenPlaceholder: "Obra 03 — Proporción original"
+        id: "arte-chompipe",
+        titulo: "Chompipe",
+        categoria: "Acrílico sobre lienzo",
+        anio: "2020",
+        descripcion: "",
+        imagen: "assets/img/arte/chompipe.jpg"
+      },
+      {
+        id: "arte-tarde-dulce",
+        titulo: "Tarde dulce",
+        categoria: "Acrílico sobre lienzo",
+        anio: "2020",
+        descripcion: "",
+        imagen: "assets/img/arte/pan-dulce.jpg"
+      },
+      {
+        id: "arte-triptico-torogoz",
+        titulo: "Tríptico Torogoz",
+        categoria: "Acrílico sobre lienzo",
+        anio: "2020",
+        descripcion: "",
+        imagen: "assets/img/arte/triptico-torogoz.jpg"
+      },
+      {
+        id: "arte-baby-groot",
+        titulo: "Baby Groot",
+        categoria: "Acrílico sobre lienzo",
+        anio: "2022",
+        descripcion: "",
+        imagen: "assets/img/arte/mini-grood.jpg"
+      },
+      {
+        id: "arte-pedro",
+        titulo: "Pedro",
+        categoria: "Acuarela sobre lienzo",
+        anio: "2024",
+        descripcion: "",
+        imagen: "assets/img/arte/pedro.jpg"
       }
     ]
   },
@@ -222,6 +251,13 @@ export const portfolioContent = {
             institucion: "Certificado de logro en línea (Verified)",
             anio: 2026,
             imagen: "assets/img/certificados/participacion-juvenil.jpeg"
+          },
+          {
+            id: "cert-medio-ambiente",
+            titulo: "Medio Ambiente.",
+            institucion: "",
+            anio: 2026,
+            imagen: "assets/img/certificados/medio-ambiente.jpeg"
           },
           {
             id: "cert-educacion-genero",

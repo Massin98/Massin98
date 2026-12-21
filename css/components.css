@@ -454,6 +454,19 @@
 }
 
 /* Project & Art Cards */
+.art-item__trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.art-item__trigger:hover .media-frame--art img {
+  transform: scale(1.02);
+}
+
 .project-card__body,
 .art-item__body {
   padding-top: 1.1rem;
@@ -697,6 +710,30 @@
   font-size: var(--text-xs);
   letter-spacing: 0.06em;
   text-transform: uppercase;
+}
+
+/* Section-specific visual styling: Formación y certificaciones */
+#formacion {
+  background: linear-gradient(135deg, #D6D6D6 0%, #B8B8B8 100%);
+  --section-ink: #171717;
+  --section-muted: #3D3D3D;
+  --section-accent: #526B80;
+  --section-border: rgba(23, 23, 23, 0.16);
+}
+
+#formacion .cert-card__frame {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  overflow: visible;
+}
+
+#formacion .cert-card__frame img {
+  box-shadow: 0 10px 24px rgba(23, 23, 23, 0.14);
+}
+
+#formacion .cert-card:hover .cert-card__frame img {
+  box-shadow: 0 14px 30px rgba(23, 23, 23, 0.2);
 }
 
 /* Certificates Gallery & Lightbox */

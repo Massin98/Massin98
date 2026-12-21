@@ -83,21 +83,28 @@ function renderArtGallery(arte) {
   if (!container) return;
 
   container.innerHTML = arte.items
-    .map(
-      (item) => `
+    .map((item) => {
+      const caption = `${item.titulo} — ${item.categoria} · ${item.anio}`;
+      const mediaHTML = item.imagen
+        ? `<button type="button" class="art-item__trigger" data-lightbox-src="${item.imagen}" data-lightbox-title="${caption}" aria-label="Ampliar ${item.titulo}">
+            ${createMediaMarkup(item.imagen, item.titulo, item.imagenPlaceholder, "media-frame--art")}
+          </button>`
+        : createMediaMarkup(item.imagen, item.titulo, item.imagenPlaceholder, "media-frame--art");
+
+      return `
       <article class="art-item" data-reveal>
-        ${createMediaMarkup(item.imagen, item.titulo, item.imagenPlaceholder, "media-frame--art")}
+        ${mediaHTML}
         <div class="art-item__body">
           <div class="card-meta">
             ${item.categoria ? `<span>${item.categoria}</span>` : ""}
             <span>${item.anio}</span>
           </div>
           <h3 class="card-title">${item.titulo}</h3>
-          <p class="card-desc">${item.descripcion}</p>
+          ${item.descripcion ? `<p class="card-desc">${item.descripcion}</p>` : ""}
         </div>
       </article>
-    `
-    )
+    `;
+    })
     .join("");
 }
 
