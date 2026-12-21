@@ -31,7 +31,7 @@ export const portfolioContent = {
       "Mi formación universitaria, aún en desarrollo, me ha acercado a las herramientas digitales, mientras que distintos cursos han fortalecido mi interés por la tecnología. Actualmente, continúo aprendiendo sobre marketing digital e inteligencia artificial para explorar nuevas formas de crear, comunicar y desarrollar proyectos.",
       "Creo en la creatividad como una herramienta para conectar conocimientos, construir propuestas y transformar realidades."
     ],
-    imagen: "assets/img/about/foto-sobre-mi.jpg",
+    imagen: "assets/img/about/Foto-sobre-mi.jpg",
     imagenAlt: "Retrato de Antonio Massin",
     imagenPlaceholder: "Espacio reservado — Retrato personal (3:4)",
     pilares: [
