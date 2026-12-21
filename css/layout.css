@@ -146,6 +146,30 @@ body {
   }
 }
 
+/* Marketing Practices Two-Row Grid */
+.practicas-grid {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2rem, 4vw, 3rem);
+}
+
+.practicas-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  align-items: start;
+}
+
+@media (min-width: 768px) {
+  .practicas-row--two {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .practicas-row--three {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 /* Art Gallery — Preserves Original Aspect Ratios */
 .art-gallery {
   columns: 1;

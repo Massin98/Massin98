@@ -712,6 +712,61 @@
   text-transform: uppercase;
 }
 
+/* Marketing Practices Subsection */
+.marketing-practicas {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.practicas-header {
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+  max-width: 62ch;
+}
+
+.practicas-title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 500;
+  color: var(--section-ink);
+  margin-bottom: 0.75rem;
+}
+
+.practicas-intro {
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: var(--section-muted);
+  text-align: justify;
+}
+
+.practica-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.practica-card__body {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.practica-card__title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--section-ink);
+}
+
+.practica-card__year {
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  color: var(--section-muted);
+  flex-shrink: 0;
+}
+
 /* Section-specific visual styling: Formación y certificaciones */
 #formacion {
   background: linear-gradient(135deg, #D6D6D6 0%, #B8B8B8 100%);

@@ -179,26 +179,46 @@ export const portfolioContent = {
     titulo: "Marketing digital e inteligencia artificial",
     intro:
       "Proyectos de comunicación estratégica, posicionamiento digital y aplicación práctica de inteligencia artificial.",
-    items: [
-      {
-        id: "marketing-01",
-        titulo: "[Espacio reservado] Caso o proyecto 01",
-        categoria: "Estrategia / IA",
-        anio: "Año",
-        descripcion: "Espacio reservado para explicar el reto, la estrategia aplicada y los resultados obtenidos.",
-        imagen: null,
-        imagenPlaceholder: "Visual de proyecto Marketing e IA 01"
-      },
-      {
-        id: "marketing-02",
-        titulo: "[Espacio reservado] Caso o proyecto 02",
-        categoria: "Estrategia / IA",
-        anio: "Año",
-        descripcion: "Espacio reservado para explicar el reto, la estrategia aplicada y los resultados obtenidos.",
-        imagen: null,
-        imagenPlaceholder: "Visual de proyecto Marketing e IA 02"
-      }
-    ]
+    items: [],
+    practicas: {
+      titulo: "Prácticas de marketing digital e IA",
+      intro:
+        "Ejercicios prácticos desarrollados durante mi formación en marketing digital e inteligencia artificial, enfocados en la planificación de contenidos, el diseño gráfico y la comunicación publicitaria.",
+      fila1: [
+        {
+          id: "practica-calendario",
+          titulo: "Planificación de calendario editorial.",
+          anio: "2026",
+          imagen: "assets/img/marketing/presentacion_calendario_editorial.jpeg"
+        },
+        {
+          id: "practica-valla",
+          titulo: "Diseño de valla publicitaria.",
+          anio: "2026",
+          imagen: "assets/img/marketing/valla-publicitaria.jpg"
+        }
+      ],
+      fila2: [
+        {
+          id: "practica-feed",
+          titulo: "Diseño de publicación para feed.",
+          anio: "2026",
+          imagen: "assets/img/marketing/publicacion-feed.jpg"
+        },
+        {
+          id: "practica-historia",
+          titulo: "Diseño de publicación para historias.",
+          anio: "2026",
+          imagen: "assets/img/marketing/publicacion-historia.jpg"
+        },
+        {
+          id: "practica-publicidad",
+          titulo: "Diseño de publicidad digital.",
+          anio: "2026",
+          imagen: "assets/img/marketing/publicidad-historias.jpg"
+        }
+      ]
+    }
   },
 
   formacion: {

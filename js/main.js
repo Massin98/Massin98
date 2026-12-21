@@ -1,4 +1,4 @@
-import { renderPortfolio } from "./render.js";
+import { renderPortfolio } from "./render.js?v=2026.12.21";
 
 function initMobileNav() {
   const toggle = document.querySelector(".nav-toggle");

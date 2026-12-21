@@ -1,4 +1,4 @@
-import { portfolioContent } from "../data/content.js";
+import { portfolioContent } from "../data/content.js?v=2026.12.21";
 
 /**
  * Genera el bloque de imagen o espacio reservado si aún no hay archivo.
@@ -128,6 +128,13 @@ function renderProjectsGrid(sectionData, targetId) {
   const container = document.getElementById(targetId);
   if (!container) return;
 
+  if (!sectionData.items || sectionData.items.length === 0) {
+    container.innerHTML = "";
+    container.style.display = "none";
+    return;
+  }
+
+  container.style.display = "";
   container.innerHTML = sectionData.items.map(createProjectCardHTML).join("");
 }
 
@@ -263,12 +270,54 @@ function renderContactInfo(contacto) {
   `;
 }
 
+function renderMarketingPracticas(practicas) {
+  const container = document.getElementById("marketing-practicas");
+  if (!container || !practicas) return;
+
+  const renderCard = (item) => {
+    const caption = `${item.titulo} · ${item.anio}`;
+    return `
+      <article class="practica-card" data-reveal>
+        <button
+          type="button"
+          class="art-item__trigger"
+          data-lightbox-src="${item.imagen}"
+          data-lightbox-title="${caption}"
+          aria-label="Ampliar ${item.titulo}"
+        >
+          ${createMediaMarkup(item.imagen, item.titulo, "", "media-frame--art")}
+        </button>
+        <div class="practica-card__body">
+          <h4 class="practica-card__title">${item.titulo}</h4>
+          <span class="practica-card__year">${item.anio}</span>
+        </div>
+      </article>
+    `;
+  };
+
+  container.innerHTML = `
+    <div class="practicas-header" data-reveal>
+      <h3 class="practicas-title">${practicas.titulo}</h3>
+      <p class="practicas-intro">${practicas.intro}</p>
+    </div>
+    <div class="practicas-grid">
+      <div class="practicas-row practicas-row--two">
+        ${practicas.fila1.map(renderCard).join("")}
+      </div>
+      <div class="practicas-row practicas-row--three">
+        ${practicas.fila2.map(renderCard).join("")}
+      </div>
+    </div>
+  `;
+}
+
 export function renderPortfolio() {
   renderHero(portfolioContent.hero);
   renderAbout(portfolioContent.about);
   renderArtGallery(portfolioContent.arte);
   renderLiderazgoMasonry(portfolioContent.liderazgo, "liderazgo-grid");
   renderProjectsGrid(portfolioContent.marketing, "marketing-grid");
+  renderMarketingPracticas(portfolioContent.marketing.practicas);
   renderCertifications(portfolioContent.formacion);
   renderContactInfo(portfolioContent.contacto);
 }
