@@ -316,6 +316,7 @@ export const portfolioContent = {
     titulo: "Contacto",
     intro: "Conversemos sobre nuevas ideas, proyectos y oportunidades de colaboración.",
     correo: "antoniopinedamassin@gmail.com",
+    correoUrl: "https://mail.google.com/mail/?view=cm&fs=1&to=antoniopinedamassin@gmail.com",
     telefono: "+503 7657-1824",
     telefonoHref: "tel:+50376571824",
     whatsappUrl:

@@ -116,6 +116,28 @@ function initCertLightbox() {
   });
 }
 
+function initCopyEmail() {
+  document.addEventListener("click", async (e) => {
+    const btn = e.target.closest("[data-copy-email]");
+    if (!btn) return;
+
+    const email = btn.getAttribute("data-copy-email");
+    const feedback = btn.parentElement?.querySelector(".copy-feedback");
+
+    try {
+      await navigator.clipboard.writeText(email);
+      if (feedback) {
+        feedback.textContent = "Correo copiado";
+        setTimeout(() => {
+          feedback.textContent = "";
+        }, 2500);
+      }
+    } catch {
+      if (feedback) feedback.textContent = "";
+    }
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   renderPortfolio();
   initMobileNav();
@@ -123,4 +145,5 @@ document.addEventListener("DOMContentLoaded", () => {
   initActiveNav();
   initContactFormUI();
   initCertLightbox();
+  initCopyEmail();
 });

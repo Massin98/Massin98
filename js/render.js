@@ -202,13 +202,28 @@ function renderContactInfo(contacto) {
     <p class="contact-intro">${contacto.intro}</p>
     <div>
       <p class="contact-item__label">Correo electrónico</p>
-      <a href="mailto:${contacto.correo}" class="contact-link">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="2" y="4" width="20" height="16" rx="2" />
-          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-        </svg>
-        <span>${contacto.correo}</span>
-      </a>
+      <div class="contact-email-row">
+        <a href="${contacto.correoUrl}" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+          <span>${contacto.correo}</span>
+        </a>
+        <button
+          type="button"
+          class="copy-btn"
+          data-copy-email="${contacto.correo}"
+          aria-label="Copiar dirección de correo electrónico"
+          title="Copiar correo"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+          </svg>
+        </button>
+        <span class="copy-feedback" aria-live="polite"></span>
+      </div>
     </div>
     <div>
       <p class="contact-item__label">Teléfono y WhatsApp</p>
