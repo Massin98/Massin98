@@ -556,6 +556,42 @@
   gap: 1.5rem;
 }
 
+.contact-intro {
+  font-size: var(--text-lg);
+  line-height: 1.65;
+  color: var(--section-muted);
+  max-width: 42ch;
+}
+
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: var(--text-lg);
+  color: var(--section-ink);
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.contact-link svg {
+  color: var(--section-accent);
+  flex-shrink: 0;
+}
+
+.contact-link:hover {
+  color: var(--section-accent);
+  transform: translateX(3px);
+}
+
+.contact-actions {
+  padding-top: 0.5rem;
+}
+
+.btn--whatsapp {
+  background-color: var(--section-accent);
+  border-color: var(--section-accent);
+  color: var(--color-white);
+}
+
 .contact-item__label {
   font-size: var(--text-xs);
   letter-spacing: 0.12em;

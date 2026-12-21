@@ -314,14 +314,15 @@ export const portfolioContent = {
   contacto: {
     indice: "06",
     titulo: "Contacto",
-    intro:
-      "Abierto a colaboraciones creativas, proyectos comunitarios y consultoría en estrategia digital.",
-    correo: "[Espacio reservado] correo@ejemplo.com",
-    ubicacion: "[Espacio reservado] Ciudad, País",
-    redes: [
-      { nombre: "LinkedIn", url: "#" },
-      { nombre: "Instagram", url: "#" },
-      { nombre: "Behance / Portafolio", url: "#" }
-    ]
+    intro: "Conversemos sobre nuevas ideas, proyectos y oportunidades de colaboración.",
+    correo: "antoniopinedamassin@gmail.com",
+    telefono: "+503 7657-1824",
+    telefonoHref: "tel:+50376571824",
+    whatsappUrl:
+      "https://wa.me/50376571824?text=Hola%2C%20Antonio.%20He%20visitado%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20ponerme%20en%20contacto%20contigo.",
+    linkedin: {
+      nombre: "LinkedIn",
+      url: "https://www.linkedin.com/in/antoniomassin"
+    }
   }
 };
