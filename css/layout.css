@@ -1,0 +1,163 @@
+/* Editorial Layout & Grid System */
+body {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  position: relative;
+  background-color: var(--section-bg);
+  color: var(--section-ink);
+  padding-block: var(--section-gap);
+  transition: background-color var(--transition-slow), color var(--transition-fast);
+}
+
+.section--hero {
+  padding-top: calc(var(--nav-height) + clamp(2.5rem, 6vw, 5rem));
+  padding-bottom: clamp(4.5rem, 8vw, 7.5rem);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Direct Editorial Section Header */
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--section-border);
+}
+
+.section-meta {
+  font-size: var(--text-xs);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--section-accent);
+  font-weight: 500;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--section-ink);
+}
+
+/* Asymmetric Hero Grid */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 4rem);
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .hero-grid {
+    grid-template-columns: 7fr 5fr;
+    gap: 4.5rem;
+  }
+}
+
+/* About Asymmetric Grid */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+@media (min-width: 860px) {
+  .about-grid {
+    grid-template-columns: 5fr 7fr;
+  }
+}
+
+/* Editorial Project Grids */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 4vw, 3.5rem);
+}
+
+@media (min-width: 768px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: clamp(2rem, 4vw, 3.5rem);
+    row-gap: clamp(3rem, 5vw, 4.5rem);
+  }
+
+  .projects-grid--asymmetric > *:nth-child(even) {
+    margin-top: 3rem;
+  }
+}
+
+/* Two-Column Independent Masonry (Liderazgo) */
+.masonry-columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+@media (min-width: 768px) {
+  .masonry-columns {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: clamp(2rem, 4vw, 3.5rem);
+  }
+}
+
+.masonry-col {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.5rem, 4vw, 3.5rem);
+}
+
+/* Art Gallery — Preserves Original Aspect Ratios */
+.art-gallery {
+  columns: 1;
+  column-gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+@media (min-width: 680px) {
+  .art-gallery {
+    columns: 2;
+  }
+}
+
+@media (min-width: 1080px) {
+  .art-gallery {
+    columns: 3;
+  }
+}
+
+.art-item {
+  break-inside: avoid;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+/* Contact Grid */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+@media (min-width: 860px) {
+  .contact-grid {
+    grid-template-columns: 5fr 7fr;
+  }
+}

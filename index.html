@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANTONIO MASSIN — Creativo multidisciplinario</title>
+  <meta name="description"
+    content="Portafolio personal de Antonio Massin: Arte y expresión artística, Liderazgo y gestión comunitaria, Marketing digital e inteligencia artificial." />
+
+  <!-- Tipografía editorial y legible -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Hojas de estilo modulares -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+
+<body>
+  <!-- Navegación superior minimalista -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand-mark">ANTONIO MASSIN</a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link is-active">Inicio</a>
+        <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+        <a href="#arte" class="nav-link">Arte</a>
+        <a href="#liderazgo" class="nav-link">Liderazgo</a>
+        <a href="#marketing" class="nav-link">Marketing e IA</a>
+        <a href="#formacion" class="nav-link">Formación</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú adaptable para móviles -->
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Navegación móvil">
+    <a href="#inicio" class="nav-link">Inicio</a>
+    <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+    <a href="#arte" class="nav-link">Arte y expresión artística</a>
+    <a href="#liderazgo" class="nav-link">Liderazgo y gestión comunitaria</a>
+    <a href="#marketing" class="nav-link">Marketing digital e IA</a>
+    <a href="#formacion" class="nav-link">Formación y certificaciones</a>
+    <a href="#contacto" class="nav-link">Contacto</a>
+  </nav>
+
+  <main>
+    <!-- 1. Inicio (Fondo oscuro con acentos azul mate) -->
+    <section id="inicio" class="section section--hero theme--dark">
+      <div class="container">
+        <div id="hero-content" class="hero-grid"></div>
+      </div>
+    </section>
+
+    <!-- 2. Sobre mí (Fondo claro) -->
+    <section id="sobre-mi" class="section theme--light">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <h2 class="section-title">Sobre mí</h2>
+        </header>
+        <div id="about-content" class="about-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. Arte y expresión artística (Fondo oscuro) -->
+    <section id="arte" class="section theme--dark">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <h2 class="section-title">Arte y expresión artística</h2>
+        </header>
+        <div id="arte-gallery" class="art-gallery"></div>
+      </div>
+    </section>
+
+    <!-- 4. Liderazgo y gestión comunitaria (Fondo claro) -->
+    <section id="liderazgo" class="section theme--light">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <h2 class="section-title">Liderazgo y gestión comunitaria</h2>
+        </header>
+        <div id="liderazgo-grid" class="masonry-columns"></div>
+      </div>
+    </section>
+
+    <!-- 5. Marketing digital e inteligencia artificial (Fondo azul mate) -->
+    <section id="marketing" class="section theme--accent">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <h2 class="section-title">Marketing digital e inteligencia artificial</h2>
+        </header>
+        <div id="marketing-grid" class="projects-grid projects-grid--asymmetric"></div>
+      </div>
+    </section>
+
+    <!-- 6. Formación y certificaciones (Fondo claro) -->
+    <section id="formacion" class="section theme--light">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <h2 class="section-title">Formación y certificaciones</h2>
+        </header>
+        <div id="formacion-list" class="cert-list"></div>
+      </div>
+    </section>
+
+    <!-- 7. Contacto (Fondo oscuro) -->
+    <section id="contacto" class="section theme--dark">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <h2 class="section-title">Contacto</h2>
+        </header>
+
+        <div class="contact-grid">
+          <div id="contact-details" class="contact-details" data-reveal></div>
+
+          <form id="contact-form" class="contact-form" data-reveal>
+            <div class="form-group">
+              <label class="form-label" for="nombre">Nombre</label>
+              <input class="form-control" type="text" id="nombre" name="nombre" placeholder="Tu nombre completo"
+                required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="correo">Correo electrónico</label>
+              <input class="form-control" type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com"
+                required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="mensaje">Mensaje</label>
+              <textarea class="form-control" id="mensaje" name="mensaje" rows="4"
+                placeholder="Cuéntame sobre tu proyecto o colaboración..." required></textarea>
+            </div>
+
+            <div>
+              <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+            </div>
+            <p id="form-status" class="form-notice" aria-live="polite">
+              Interfaz preparada. El envío real se integrará en una fase posterior.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer theme--dark">
+    <div class="container footer-inner">
+      <span>ANTONIO MASSIN — Creativo multidisciplinario</span>
+      <span>Portafolio personal</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
