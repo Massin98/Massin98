@@ -111,7 +111,7 @@
         <header class="section-header" data-reveal>
           <h2 class="section-title">Formación y certificaciones</h2>
         </header>
-        <div id="formacion-list" class="cert-list"></div>
+        <div id="formacion-list" class="cert-gallery"></div>
       </div>
     </section>
 
@@ -162,6 +162,14 @@
       <span>Portafolio personal</span>
     </div>
   </footer>
+
+  <div id="cert-lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Vista ampliada del certificado">
+    <button id="lightbox-close" class="lightbox__close" type="button" aria-label="Cerrar vista ampliada">&times;</button>
+    <div class="lightbox__dialog">
+      <img id="lightbox-img" class="lightbox__img" alt="" />
+      <p id="lightbox-caption" class="lightbox__caption"></p>
+    </div>
+  </div>
 
   <script type="module" src="js/main.js"></script>
 </body>

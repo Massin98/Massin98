@@ -177,27 +177,136 @@ export const portfolioContent = {
     titulo: "Formación y certificaciones",
     intro:
       "Registro estructurado de estudios académicos, cursos especializados y certificaciones.",
-    items: [
+    grupos: [
       {
-        id: "cert-01",
-        tipo: "Formación / Certificado",
-        titulo: "[Espacio reservado] Título o certificación 01",
-        institucion: "Institución emisora",
-        anio: "Año"
+        id: "arte",
+        titulo: "Arte y expresión artística",
+        items: [
+          {
+            id: "cert-acuarela",
+            titulo: "Taller: Principios básicos de la acuarela.",
+            institucion: "AGEF — Universidad de El Salvador",
+            anio: 2024,
+            imagen: "assets/img/certificados/principios-basicos-de-la-acuarela.jpeg"
+          }
+        ]
       },
       {
-        id: "cert-02",
-        tipo: "Formación / Certificado",
-        titulo: "[Espacio reservado] Título o certificación 02",
-        institucion: "Institución emisora",
-        anio: "Año"
+        id: "liderazgo",
+        titulo: "Liderazgo y gestión comunitaria",
+        items: [
+          {
+            id: "cert-jovenes-innovadores",
+            titulo: "Jóvenes Innovadores: Construyendo Oportunidades de Desarrollo Sostenible con Tecnología en El Salvador.",
+            institucion: "FUSALMO / Red de Juventudes FUSALMO",
+            anio: 2026,
+            imagen: "assets/img/certificados/jovenes-innovadores.jpeg"
+          },
+          {
+            id: "cert-inclusion",
+            titulo: "Inclusión.",
+            institucion: "Certificado de logro en línea (Verified)",
+            anio: 2026,
+            imagen: "assets/img/certificados/inclusion.jpeg"
+          },
+          {
+            id: "cert-cultura-paz",
+            titulo: "Cultura de Paz.",
+            institucion: "Certificado de logro en línea (Verified)",
+            anio: 2026,
+            imagen: "assets/img/certificados/cultura-de-paz.jpeg"
+          },
+          {
+            id: "cert-participacion-juvenil",
+            titulo: "Participación Juvenil.",
+            institucion: "Certificado de logro en línea (Verified)",
+            anio: 2026,
+            imagen: "assets/img/certificados/participacion-juvenil.jpeg"
+          },
+          {
+            id: "cert-educacion-genero",
+            titulo: "Escuela de educación en género.",
+            institucion: "Asociación Equipo Maíz",
+            anio: 2023,
+            imagen: "assets/img/certificados/educacion-en-genero.jpeg"
+          },
+          {
+            id: "cert-tiempo-para-mi",
+            titulo: "Taller comunitario «Tiempo para mí».",
+            institucion: "CIIE / ACNUR",
+            anio: 2022,
+            imagen: "assets/img/certificados/tiempo-para-mi-ciie.jpeg"
+          },
+          {
+            id: "cert-sensibilizacion-derechos",
+            titulo: "Jornada de Sensibilización en Derechos para las Personas con Discapacidad y Normativas Aplicables.",
+            institucion: "CONAIPD / ACNUR",
+            anio: 2022,
+            imagen: "assets/img/certificados/sensibilización-en-derechos.jpeg"
+          },
+          {
+            id: "cert-feminismo-genero",
+            titulo: "Círculo de Estudio sobre Feminismo y Género.",
+            institucion: "Asociación Equipo Maíz",
+            anio: 2022,
+            imagen: "assets/img/certificados/feminismo-y-genero.jpeg"
+          },
+          {
+            id: "cert-analisis-estructural",
+            titulo: "Escuela de análisis estructural y patriarcal para personas comunicadoras.",
+            institucion: "Asociación Equipo Maíz",
+            anio: 2021,
+            imagen: "assets/img/certificados/analisis-estructural.jpeg"
+          },
+          {
+            id: "cert-dirigentes-base",
+            titulo: "Escuela de Formación de Dirigentes de Base.",
+            institucion: "Asociación Equipo Maíz",
+            anio: 2018,
+            imagen: "assets/img/certificados/dirigentes-de-base.jpeg"
+          },
+          {
+            id: "cert-cambia-tu-entorno",
+            titulo: "Escuela de Liderazgo «Cambia tu Entorno».",
+            institucion: "Juventud en Acción",
+            anio: null,
+            imagen: "assets/img/certificados/cambia-tu-entorno.jpeg"
+          }
+        ]
       },
       {
-        id: "cert-03",
-        tipo: "Formación / Certificado",
-        titulo: "[Espacio reservado] Título o certificación 03",
-        institucion: "Institución emisora",
-        anio: "Año"
+        id: "marketing",
+        titulo: "Marketing digital e inteligencia artificial",
+        items: [
+          {
+            id: "cert-ofimatica",
+            titulo: "Ofimática Básico (Grado Digital).",
+            institucion: "Ministerio de Educación de El Salvador",
+            anio: 2016,
+            imagen: "assets/img/certificados/ofimática-basico.jpeg"
+          },
+          {
+            id: "cert-entrepreneurship",
+            titulo: "Entrepreneurship.",
+            institucion: "Cisco Networking Academy",
+            anio: 2016,
+            imagen: "assets/img/certificados/it-essentials.jpeg"
+          },
+          {
+            id: "cert-it-essentials",
+            titulo: "IT Essentials.",
+            institucion: "Cisco Networking Academy / Fundación Salvador del Mundo",
+            anio: 2016,
+            imagen: "assets/img/certificados/it-essentials-2.jpeg"
+          },
+          {
+            id: "cert-meta-dma",
+            titulo: "Meta Certified Digital Marketing Associate.",
+            institucion: "Meta",
+            anio: 2026,
+            imagen: "assets/img/certificados/meta-certified-digital-marketing-associate.png"
+          }
+        ]
       }
     ]
   },

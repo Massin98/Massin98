@@ -126,6 +126,26 @@ body {
   gap: clamp(2.5rem, 4vw, 3.5rem);
 }
 
+/* Compact Certificates Gallery: 1 col mobile, 2 cols tablet, 3 cols desktop */
+.cert-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1.25rem, 2.5vw, 2rem);
+  align-items: start;
+}
+
+@media (min-width: 640px) {
+  .cert-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .cert-gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 /* Art Gallery — Preserves Original Aspect Ratios */
 .art-gallery {
   columns: 1;

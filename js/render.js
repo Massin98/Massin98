@@ -150,17 +150,47 @@ function renderCertifications(formacion) {
   const container = document.getElementById("formacion-list");
   if (!container) return;
 
-  container.innerHTML = formacion.items
-    .map(
-      (item) => `
-      <div class="cert-row" data-reveal>
-        <span class="cert-type">${item.tipo}</span>
-        <h3 class="cert-title">${item.titulo}</h3>
-        <span class="cert-inst">${item.institucion}</span>
-        <span class="cert-year">${item.anio}</span>
-      </div>
-    `
-    )
+  const sortByYearDesc = (a, b) => {
+    if (a.anio == null && b.anio == null) return 0;
+    if (a.anio == null) return 1;
+    if (b.anio == null) return -1;
+    return b.anio - a.anio;
+  };
+
+  container.className = "cert-groups";
+  container.innerHTML = formacion.grupos
+    .map((grupo) => {
+      const sortedItems = [...grupo.items].sort(sortByYearDesc);
+      const cardsHTML = sortedItems
+        .map((item) => {
+          const metaParts = [item.institucion, item.anio].filter(Boolean).join(" · ");
+          const caption = metaParts ? `${item.titulo} — ${metaParts}` : item.titulo;
+          return `
+            <button
+              type="button"
+              class="cert-card"
+              data-reveal
+              data-lightbox-src="${item.imagen}"
+              data-lightbox-title="${caption}"
+              aria-label="Ampliar ${item.titulo}"
+            >
+              <div class="cert-card__frame">
+                <img src="${item.imagen}" alt="${item.titulo}" loading="lazy" />
+              </div>
+              <span class="cert-card__title">${item.titulo}</span>
+              ${metaParts ? `<span class="cert-card__meta">${metaParts}</span>` : ""}
+            </button>
+          `;
+        })
+        .join("");
+
+      return `
+        <div class="cert-group" data-reveal>
+          <h3 class="cert-group__title">${grupo.titulo}</h3>
+          <div class="cert-gallery">${cardsHTML}</div>
+        </div>
+      `;
+    })
     .join("");
 }
 

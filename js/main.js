@@ -77,10 +77,50 @@ function initContactFormUI() {
   });
 }
 
+function initCertLightbox() {
+  const lightbox = document.getElementById("cert-lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+  const lightboxCaption = document.getElementById("lightbox-caption");
+  const closeBtn = document.getElementById("lightbox-close");
+  if (!lightbox || !lightboxImg || !lightboxCaption || !closeBtn) return;
+
+  const closeLightbox = () => {
+    lightbox.classList.remove("is-open");
+    lightbox.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+    lightboxImg.removeAttribute("src");
+  };
+
+  document.addEventListener("click", (e) => {
+    const trigger = e.target.closest("[data-lightbox-src]");
+    if (!trigger) return;
+
+    lightboxImg.src = trigger.getAttribute("data-lightbox-src");
+    lightboxImg.alt = trigger.getAttribute("data-lightbox-title") || "";
+    lightboxCaption.textContent = trigger.getAttribute("data-lightbox-title") || "";
+    lightbox.classList.add("is-open");
+    lightbox.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  });
+
+  closeBtn.addEventListener("click", closeLightbox);
+
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && lightbox.classList.contains("is-open")) {
+      closeLightbox();
+    }
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   renderPortfolio();
   initMobileNav();
   initScrollReveal();
   initActiveNav();
   initContactFormUI();
+  initCertLightbox();
 });
