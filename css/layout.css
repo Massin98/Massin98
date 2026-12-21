@@ -130,8 +130,8 @@ body {
 .cert-gallery {
   display: grid;
   grid-template-columns: 1fr;
-  gap: clamp(1.25rem, 2.5vw, 2rem);
-  align-items: start;
+  gap: clamp(1.5rem, 2.5vw, 2.25rem);
+  align-items: stretch;
 }
 
 @media (min-width: 640px) {

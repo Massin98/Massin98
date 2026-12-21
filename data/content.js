@@ -15,7 +15,7 @@ export const portfolioContent = {
     tituloPrincipal: "Artista Multidisciplinario",
     subtitulo:
       "Soy un artista que busca, a través del arte, las herramientas digitales y la experiencia en organización comunitaria, expresar ideas, visibilizar propuestas y transformar entornos",
-    imagen: "assets/img/hero/Foto-portada.jpeg",
+    imagen: "assets/img/hero/retrato-portafolio.png",
     imagenAlt: "Fotografía principal de Antonio Massin",
     imagenPlaceholder: "Espacio reservado — Fotografía principal (4:5)"
   },
